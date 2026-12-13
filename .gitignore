@@ -1,0 +1,34 @@
+.venv/
+__pycache__/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+
+# Local libraries, playlists and reports.
+/Documents/
+/Exports/
+/treki/
+*.mp3
+*.aac
+*.m4a
+*.flac
+*.wav
+*.ogg
+*.opus
+*.sqlite*
+*.db
+*.apk
+*.aab
+
+# Machine-specific files and signing material.
+.env
+.env.*
+.idea/
+.vscode/
+*.iml
+*.keystore
+*.jks
+key.properties
+desktop.ini
+Thumbs.db
